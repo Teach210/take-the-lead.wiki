@@ -26,4 +26,5 @@ Optional input for photos (update coming for upload options, videos and other me
 
 *Step 5: Create and Publish*
 Your campaign has been made ready for public and by clicking this button you authorize Take The Lead to display the information you input, and that the information is correct to your knowledge.
+
 _*Note:* Take The Lead has a verification process that corroborates the amount asked for in the story to the amount due to the Veterinary hospital. Inconsistent or incorrect amounts will result in the campaign being ended or denied._
