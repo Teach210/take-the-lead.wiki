@@ -1,3 +1,5 @@
+**Author:** Madeline Lacey
+
 Navigate to https://pr-id.ttl.hirrrooo.com/login for the most up-to-date prototype and login home page.
 
 Please see Creating An Account for details on how to log in. This guide assumes you have created an account and are logged in.
