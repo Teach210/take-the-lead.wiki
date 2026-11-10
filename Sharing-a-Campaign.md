@@ -1,3 +1,5 @@
+**Author:** Madeline Lacey
+
 A campaign is only successful if it is shared; if the link is not dispersed among the Member's associates, it may not get the traction it needs.
 
 Sharing a campaign can be done in several ways.
