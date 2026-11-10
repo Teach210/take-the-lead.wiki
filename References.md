@@ -8,7 +8,7 @@ Red Team: Lacey, M., Siam, S., Lopez, J., Evans, J., Lockett, J., Basil, H., (20
 
 NOMV Board of Directors. (2017, October 1). _Veterinary Profession Mental Wellness: Not one more vet: NOMV_. Not One More Vet. https://nomv.org/
 
-Red Team: Lacey, M., Siam, S., Lopez, J., Evans, J., Lockett, J., Basil, H., _Take The Lead Slide Deck_. https://docs.google.com/presentation/d/1fMT1mr5lzd49JsqnMI66UK1awXY30v3f7sXNBwCdtjw/edit?slide=id.g3d86e310d8e_1_0#slide=id.g3d86e310d8e_1_0
+Red Team: Lacey, M., Siam, S., Lopez, J., Evans, J., Lockett, J., Basil, H., _Take The Lead Slide Deck_. Old Dominion, University, CS 410/411W, 2026. https://docs.google.com/presentation/d/1fMT1mr5lzd49JsqnMI66UK1awXY30v3f7sXNBwCdtjw/edit?slide=id.g3d86e310d8e_1_0#slide=id.g3d86e310d8e_1_0
 
 The Pet Fund. (2026). _The Pet Fund: For Veterinarians_. For Veterinarians. https://thepetfund.com/
 
