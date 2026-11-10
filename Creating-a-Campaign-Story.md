@@ -2,7 +2,7 @@ Navigate to https://pr-id.ttl.hirrrooo.com/login for the most up-to-date prototy
 
 Please see Creating An Account for details on how to log in. This guide assumes you have created an account and are logged in.
 
-CREATING A CAMPAIGN
+**CREATING A CAMPAIGN**
 _______________________________________
 **Step 1: Navigate to the Dashboard**
 
