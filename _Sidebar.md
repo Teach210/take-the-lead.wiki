@@ -1,5 +1,3 @@
-**Authors:** Siam Siam
-
 **General**
 - [[Home]]
 - [[References]]
