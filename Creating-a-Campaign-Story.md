@@ -4,16 +4,17 @@ Navigate to https://pr-id.ttl.hirrrooo.com/login for the most up-to-date prototy
 
 Please see Creating An Account for details on how to log in. This guide assumes you have created an account and are logged in.
 
-**CREATING A CAMPAIGN**
-_______________________________________
-**Step 1: Navigate to the Dashboard**
+---
+
+## Creating a Campaign
+
+### Step 1: Navigate to the Dashboard
 
 Navigate to the Dashboard from several links: the homepage will have "Check on Campaign or Create New One" button, or you can click the profile icon in the corner and select _My Dashboard_.
 
 ![Home page with Check on Campaign or Create New One button](images/04-creating-a-campaign-story/01-homepage-member-cta.png)
 
-
-**Step 2: Ensure You Are Able to Create a New Campaign**
+### Step 2: Ensure You Are Able to Create a New Campaign
 
 On your Dashboard, locate the Welcome message and, below it, a box titled "Start a Campaign for your pet". If you already have a campaign running, you cannot create another one until the current campaign is ended. Members who already have a campaign will see their current campaign with options to edit or terminate the campaign.
 
@@ -21,8 +22,7 @@ On your Dashboard, locate the Welcome message and, below it, a box titled "Start
 
 ![Dashboard for a Member who already has an active campaign](images/04-creating-a-campaign-story/03-dashboard-existing-campaign.png)
 
-
-**Step 3: Pet and Veterinary Care**
+### Step 3: Pet and Veterinary Care
 
 Input the desired information in Pet Name. It is recommended to put the pet name you call your pet in your story (such as "Scooby Needs Help" instead of "Scoobert Doo the Third Needs Help")
 
@@ -38,12 +38,11 @@ Veterinary Bill is what was charged to you after taxes; it is the total amount o
 
 ![Completed Pet and veterinary care section](images/04-creating-a-campaign-story/04-pet-and-vet-care-section.png)
 
-
-**Step 4: Campaign Information**
+### Step 4: Campaign Information
 
 Input a campaign title. 
 
-_*Note:* This displays at the top of the box in the Campaign grid; use attention-grabbing titles but refrain from alarming titles._
+_**Note:** This displays at the top of the box in the Campaign grid; use attention-grabbing titles but refrain from alarming titles._
 
 Input a short description. It is recommended you put your pet's name and a brief description such as "Scooby ate something and had to have sudden emergent surgery to get it out." This text box will not support your story.
 
@@ -54,8 +53,7 @@ Optional input for photos (update coming for upload options, videos and other me
 
 ![Completed Campaign information section](images/04-creating-a-campaign-story/06-campaign-information-section.png)
 
-
-**Step 5: Create and Publish**
+### Step 5: Create and Publish
 
 Your campaign has been made ready for public and by clicking this button you authorize Take The Lead to display the information you input, and that the information is correct to your knowledge.
 

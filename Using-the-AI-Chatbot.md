@@ -54,11 +54,11 @@ The quick-start buttons appear only at the start of a conversation. They disappe
 
 ## Funding Research: Finding Help Paying a Vet Bill
 
-**Step 1: Start a Funding Search**
+### Step 1: Start a Funding Search
 
 Select **Help paying my vet bill**, or type a question about paying for veterinary care.
 
-**Step 2: Answer the Chatbot's Questions**
+### Step 2: Answer the Chatbot's Questions
 
 The chatbot asks for any of the following details you have not already given:
 
@@ -67,7 +67,7 @@ The chatbot asks for any of the following details you have not already given:
 - Estimated cost of treatment
 - Your 5-digit ZIP code
 
-**Step 3: Review the Funding Sources**
+### Step 3: Review the Funding Sources
 
 The chatbot shows matching funding sources as numbered cards, with grants and nonprofit assistance listed before financing options. Each card shows:
 
@@ -85,17 +85,17 @@ _**Note:** Every link on the cards comes from the Take the Lead database of sour
 
 ## Care Guidance: When Your Pet Isn't Well
 
-**Step 1: Start a Care Check**
+### Step 1: Start a Care Check
 
 Select **My pet isn't well**. The chatbot replies: "I will ask a few quick yes or no questions so I can point you to the right care."
 
-**Step 2: Answer the Questions**
+### Step 2: Answer the Questions
 
 The chatbot asks 11 questions, one at a time. Each question shows its number (for example, "Question 1 of 11") and **Yes** and **No** buttons. Select the answer that fits your pet.
 
 ![Care Guidance checklist question with Yes and No buttons](images/11-using-the-ai-chatbot/05-chat-care-guidance-question.png)
 
-**Step 3: Follow the Guidance**
+### Step 3: Follow the Guidance
 
 What happens next depends on your answers:
 

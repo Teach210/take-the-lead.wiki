@@ -2,6 +2,8 @@
 
 All accounts use **email and password** — there is no social/third-party sign-in.
 
+---
+
 ## Creating an account
 
 1. Go to **`/login`** and switch to the **Create account** tab.
@@ -20,6 +22,8 @@ Errors (duplicate email, mismatched passwords, etc.) are shown inline on the for
 
 ![Create account form inline validation errors](images/03-creating-account-and-logging-in/02-create-account-errors.png)
 
+---
+
 ## Logging in
 
 1. Go to **`/login`** (the **Sign in** tab is the default).
@@ -31,11 +35,15 @@ Errors (duplicate email, mismatched passwords, etc.) are shown inline on the for
 
 If you are already signed in, visiting `/login` redirects you to the homepage automatically.
 
+---
+
 ## Signing out
 
 Use the **Sign out** button available on the **homepage** or **dashboard**.
 
 ![Sign out button on the Member Dashboard](images/03-creating-account-and-logging-in/04-sign-out-dashboard.png)
+
+---
 
 ## Notes
 

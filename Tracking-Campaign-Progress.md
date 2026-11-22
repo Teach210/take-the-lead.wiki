@@ -2,32 +2,29 @@
 
 When viewing a campaign page, progress toward its end goal is shown both publicly and privately for the campaign owner.
 
-**TRACKING CAMPAIGN PROGRESS**
+---
 
-***
+## Tracking Campaign Progress
 
-**Step 1: Viewing Progress**
+### Step 1: Viewing Progress
 
 Log-in and navigate to your Dashboard. On your Dashboard you can view your active campaigns and their progress.
 
-**Step 2: Campaign Progress**
+### Step 2: Campaign Progress
 
 Each campaign has visible indicators for money raised, days left in the campaign window, the amount of donors to the campaign, and the remaining bill.
 
 ![Owner Dashboard campaign progress metrics](images/06-tracking-campaign-progress/01-dashboard-progress-metrics.png)
 
-**Step 3: Goal Progress**
+### Step 3: Goal Progress
 
 Under the campaign progression information is the information on the progress-to-pay agreement to reference with the campaign progress. This shows the total bill amount, what Take The Lead has promised to cover, and the minimum amount the pet owner must pay.
 
 ![Promise to Pay agreement summary on the Owner Dashboard](images/06-tracking-campaign-progress/02-dashboard-promise-to-pay-summary.png)
 
+---
 
-***
-
-**TRACKING CAMPAIGN PROGRESS AS A NON-CAMPAIGN OWNER**
-
-***
+## Tracking Campaign Progress as a Non-Campaign Owner
 
 If you do not own the campaign, the public page for the campaign will contain different information relevant to tracking the campaign as a member or donor.
 
