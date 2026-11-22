@@ -6,7 +6,7 @@
 
 Navigate to the Home Page and locate the text box "Educate and Encourage!"
 
-![Educate and Encourage! section on the Home page](images/09-browsing-educational-resources/01-educate-and-encourage-card.png)
+<img src="images/09-browsing-educational-resources/01-educate-and-encourage-card.png" alt="Educate and Encourage! section on the Home page" width="660" />
 
 ---
 

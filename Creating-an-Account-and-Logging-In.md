@@ -16,11 +16,11 @@ All accounts use **email and password** — there is no social/third-party sign-
 3. Tick the **terms agreement** checkbox — required to continue.
 4. Submit. On success you are taken straight to the **homepage**, already signed in.
 
-![Create account tab on /login with password strength meter](images/03-creating-account-and-logging-in/01-create-account-tab.png)
-
 Errors (duplicate email, mismatched passwords, etc.) are shown inline on the form.
 
-![Create account form inline validation errors](images/03-creating-account-and-logging-in/02-create-account-errors.png)
+| Create account form | Inline validation errors |
+| :---: | :---: |
+| <img src="images/03-creating-account-and-logging-in/01-create-account-tab.png" alt="Create account tab on /login with password strength meter" width="420" /> | <img src="images/03-creating-account-and-logging-in/02-create-account-errors.png" alt="Create account form inline validation errors" width="210" /> |
 
 ---
 
@@ -31,7 +31,7 @@ Errors (duplicate email, mismatched passwords, etc.) are shown inline on the for
 3. Optionally leave **Remember me** checked to stay signed in across browser sessions.
 4. Submit to continue to the **homepage**.
 
-![Sign in tab on /login](images/03-creating-account-and-logging-in/03-sign-in-tab.png)
+<img src="images/03-creating-account-and-logging-in/03-sign-in-tab.png" alt="Sign in tab on /login" width="560" />
 
 If you are already signed in, visiting `/login` redirects you to the homepage automatically.
 
@@ -41,7 +41,7 @@ If you are already signed in, visiting `/login` redirects you to the homepage au
 
 Use the **Sign out** button available on the **homepage** or **dashboard**.
 
-![Sign out button on the Member Dashboard](images/03-creating-account-and-logging-in/04-sign-out-dashboard.png)
+<img src="images/03-creating-account-and-logging-in/04-sign-out-dashboard.png" alt="Sign out button on the Member Dashboard" width="640" />
 
 ---
 

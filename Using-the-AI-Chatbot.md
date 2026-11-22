@@ -17,14 +17,14 @@ Members and Guests can both use the chatbot. You do not need an account or need 
 
 Select the **Ask for help** button with the speech bubble icon in the bottom right corner of any page.
 
-![Floating Ask for help button in the bottom-right corner](images/11-using-the-ai-chatbot/01-chat-button-closed.png)
-
 - **On a laptop or desktop,** the chat panel opens above the button in the corner of the screen.
 - **On a phone,** the chat fills the whole screen.
 
 While the chat is open, the button changes to **Close** with an X.
 
-![Ask for help chat panel open on a phone](images/11-using-the-ai-chatbot/03-chat-window-mobile.png)
+| Ask for help button (closed) | Full-screen chat on a phone |
+| :---: | :---: |
+| <img src="images/11-using-the-ai-chatbot/01-chat-button-closed.png" alt="Floating Ask for help button in the bottom-right corner" width="320" /> | <img src="images/11-using-the-ai-chatbot/03-chat-window-mobile.png" alt="Ask for help chat panel open on a phone" width="210" /> |
 
 ---
 
@@ -40,7 +40,7 @@ While the chat is open, the button changes to **Close** with an X.
 
 The quick-start buttons appear only at the start of a conversation. They disappear once you send a message.
 
-![Ask for help chat window initial state on desktop](images/11-using-the-ai-chatbot/02-chat-window-initial.png)
+<img src="images/11-using-the-ai-chatbot/02-chat-window-initial.png" alt="Ask for help chat window initial state on desktop" width="290" />
 
 ---
 
@@ -77,7 +77,7 @@ The chatbot shows matching funding sources as numbered cards, with grants and no
 
 Select a card to open the source's website in a new tab.
 
-![Chatbot displaying numbered funding source cards](images/11-using-the-ai-chatbot/04-chat-funding-results.png)
+<img src="images/11-using-the-ai-chatbot/04-chat-funding-results.png" alt="Chatbot displaying numbered funding source cards" width="290" />
 
 _**Note:** Every link on the cards comes from the Take the Lead database of sources, not from the AI. Always check each source's own eligibility rules before applying._
 
@@ -93,7 +93,7 @@ Select **My pet isn't well**. The chatbot replies: "I will ask a few quick yes o
 
 The chatbot asks 11 questions, one at a time. Each question shows its number (for example, "Question 1 of 11") and **Yes** and **No** buttons. Select the answer that fits your pet.
 
-![Care Guidance checklist question with Yes and No buttons](images/11-using-the-ai-chatbot/05-chat-care-guidance-question.png)
+<img src="images/11-using-the-ai-chatbot/05-chat-care-guidance-question.png" alt="Care Guidance checklist question with Yes and No buttons" width="290" />
 
 ### Step 3: Follow the Guidance
 
@@ -102,9 +102,9 @@ What happens next depends on your answers:
 - **If any answer is a warning sign:** The chatbot shows a red box titled **"Go to an emergency vet now."** Take your pet to the nearest emergency veterinarian right away.
 - **If there are no warning signs:** The chatbot gives you an urgency level and suggests where to go for care, what to expect, and questions to ask your veterinarian.
 
-![Emergency warning alert box: Go to an emergency vet now](images/11-using-the-ai-chatbot/06-chat-care-guidance-emergency.png)
-
-![Non-emergency care guidance showing urgency badge and funding resources](images/11-using-the-ai-chatbot/07-chat-care-guidance-non-emergency.png)
+| Emergency warning sign | Non-emergency guidance |
+| :---: | :---: |
+| <img src="images/11-using-the-ai-chatbot/06-chat-care-guidance-emergency.png" alt="Emergency warning alert box: Go to an emergency vet now" width="290" /> | <img src="images/11-using-the-ai-chatbot/07-chat-care-guidance-non-emergency.png" alt="Non-emergency care guidance showing urgency badge and funding resources" width="290" /> |
 
 _**Note:** Warning signs are checked by a built-in safety check before the AI responds, so emergency instructions appear right away._
 

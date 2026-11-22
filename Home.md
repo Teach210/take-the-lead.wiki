@@ -12,7 +12,7 @@ Take the Lead is a web application that helps pet owners get their pets treated 
 
 This manual documents the prototype, which demonstrates the campaign workflow with simulated donations. No real payments are processed.
 
-![Take the Lead home page overview](images/01-home/01-homepage-overview.png)
+<img src="images/01-home/01-homepage-overview.png" alt="Take the Lead home page overview" width="360" />
 
 ## Table of Contents
 
