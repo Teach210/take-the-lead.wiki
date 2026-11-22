@@ -9,6 +9,10 @@ DONATING TO A CAMPAIGN
 Step 1: Find the campaign
 Open the campaign's public page. This can be a link a Member shared (see "Sharing a Campaign"), a campaign featured on the homepage, or one chosen from the Campaign Page, which lists all active campaigns. A campaign only accepts donations while it is approved and within its 30-day window; otherwise the page reads "Donations will be available when this campaign is approved and reaches its start date" or "This campaign has ended and is no longer accepting donations."
 
+![Campaigns directory listing active and ended campaigns](images/08-donating-to-a-campaign/01-campaigns-directory.png)
+
+![Ended campaign page showing donations are closed](images/08-donating-to-a-campaign/02-ended-campaign-notice.png)
+
 Step 2: Enter an amount
 In the "Support this campaign" box, enter a Donation (USD) amount. The minimum is $1.00 and the maximum is $100,000. Cents are allowed (for example 25.50).
 
@@ -21,11 +25,19 @@ Under "Who can see my message?" select "Everyone — shown on the campaign page"
 Step 5: Anonymous donations
 Check "Show my donation as anonymous" to hide your name. The donation is still counted and the amount still goes toward the campaign; the Recent donors list shows "Anonymous" instead of a name.
 
+![Support this campaign simulated donation form](images/08-donating-to-a-campaign/03-donation-form-guest.png)
+
 Step 6: Submit
 Click "Record simulated donation." A confirmation appears at the top of the page, the Raised total and Donations count update, and the donation appears in Recent donors (unless anonymous or the message was marked private). If the amount or details are invalid, the form shows "Enter a valid amount (at least $1) and donor details." Clicking the button twice records a single donation.
+
+![Simulated donation confirmation and updated Recent donors list](images/08-donating-to-a-campaign/05-donation-confirmation-and-donors.png)
+
+![Donation form inline validation error](images/08-donating-to-a-campaign/04-donation-form-error.png)
 
 WHAT THE CAMPAIGN OWNER SEES
 
 The Owner's Dashboard shows the number of donors, the most recent supporters and their messages (including messages marked "Only the campaign owner"), the amount raised, and the Remaining bill. Donations are paid toward the veterinary bill described in the campaign's Promise to Pay (see "Promise to Pay and Minimum Downpayment").
+
+![Owner Dashboard showing Recent donors and private owner-only messages](images/08-donating-to-a-campaign/06-owner-dashboard-donors-and-private-messages.png)
 
 _Note: A Guest is a non-account holder. A Guest can donate and leave a message, but the donation is not tied to an account, so it will not appear in any donation history if the Guest later registers. A Member who wants their donations tracked should log in before donating.

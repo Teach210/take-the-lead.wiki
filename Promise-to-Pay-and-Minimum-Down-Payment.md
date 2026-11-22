@@ -10,6 +10,8 @@ THE THREE NUMBERS
 
 The three numbers must add up: What TakeTheLead covers + Maximum owner obligation = Veterinary bill. If they do not, the form will not submit.
 
+![Promise to Pay summary with full coverage ($0.00 owner obligation)](images/07-promise-to-pay/03-promise-to-pay-full-coverage.png)
+
 ACCEPTING THE PROMISE TO PAY WHEN CREATING A CAMPAIGN
 
 Step 1: Navigation
@@ -18,8 +20,12 @@ Log in and navigate to the Member's Dashboard from the homepage or the Profile i
 Step 2: Enter the bill
 In the Veterinary bill (USD) field, enter the total bill. In the What TakeTheLead covers (USD, optional) field, enter a cap, or leave it blank to cover the whole bill. The Member must also select the veterinary hospital (or choose "Add a new hospital"), because the Promise to Pay names the hospital Take The Lead will pay.
 
+![Veterinary bill and What TakeTheLead covers input fields](images/07-promise-to-pay/01-bill-and-coverage-inputs.png)
+
 Step 3: Review the summary
 Scroll to the box titled "Promise to Pay — review before publishing." It shows the three numbers above, updating as the Member types, and a sentence under each explaining what it means, for example: "TakeTheLead pays [hospital] directly as donations arrive, up to $X" and "You owe at most $Y — the portion of the bill not covered by TakeTheLead."
+
+![Promise to Pay review before publishing box](images/07-promise-to-pay/02-promise-to-pay-review-box.png)
 
 Step 4: Accept
 Check the box that begins "I understand the veterinary bill…". The campaign cannot be published without it. Click "Create and publish campaign." A confirmation reads "Campaign published and live" or "Promise to Pay terms accepted and recorded," and the campaign moves to moderation review.
@@ -27,6 +33,10 @@ Check the box that begins "I understand the veterinary bill…". The campaign ca
 ACCEPTING THE PROMISE TO PAY ON AN EXISTING CAMPAIGN
 
 A campaign that was saved before its terms were accepted shows the notice "This campaign cannot be published until you review and accept the Promise to Pay terms below." On the Dashboard, locate the "Promise to Pay" box marked "Acceptance required." It shows the recorded bill, what TakeTheLead covers, and the maximum owner obligation. Check the "I understand…" box and click "Accept Promise to Pay terms." The badge changes to "Accepted" and the notice changes to "This campaign is awaiting moderation review before going live."
+
+![Existing campaign showing Promise to Pay acceptance required](images/07-promise-to-pay/04-existing-campaign-acceptance-required.png)
+
+![Existing campaign after accepting Promise to Pay terms](images/07-promise-to-pay/05-existing-campaign-accepted.png)
 
 Note: Only the campaign Owner can accept the Promise to Pay. A co-manager added to the campaign cannot accept it on the Owner's behalf. The accepted terms are recorded with the date, the accepting Member, and the terms version, and they stay visible on the Dashboard for the life of the campaign.
 

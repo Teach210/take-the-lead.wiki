@@ -28,6 +28,8 @@ The box displays this notice:
 
 _**Current status:** The ZIP code field and **Search** button are disabled and show "Search availability coming soon."_
 
+![Experiencing an Emergency? Let us Help search box on the Home page](images/10-finding-vet-by-zip/01-emergency-search-box.png)
+
 ---
 
 ## Step 2: Enter Your ZIP Code (Planned)
